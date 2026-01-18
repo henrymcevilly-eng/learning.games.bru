@@ -1,0 +1,453 @@
+Log: Log file open, 26/12/2025 20:06:51
+Log: GPsyonixBuildID 251202.62834.504897
+Log: Command line: -AUTH_LOGIN=unused -AUTH_PASSWORD=38b39ac7f08c48ea92d1f85562615e5a -AUTH_TYPE=exchangecode -epicapp=Sugar -epicenv=Prod -EpicPortal -epicusername="Crazyninja9158" -epicuserid=c8914e218f6d45bbb9c9980c5385a6cc -epiclocale=en -epicsandboxid=9773aa1aa54f4f7b80e44bef04986cea
+Init: WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+Log:  ... running in INSTALLED mode
+Init: Language extension: INT
+Init: Language extension: INT
+DevConfig: GConfig::LoadFile associated file:  ..\..\TAGame\Config\TAUI.ini
+Init: Version: 251202.62834.504897
+Init: Compiled (64-bit): Dec  2 2025 20:20:58
+Init: Command line: -AUTH_LOGIN=unused -AUTH_PASSWORD=38b39ac7f08c48ea92d1f85562615e5a -AUTH_TYPE=exchangecode -epicapp=Sugar -epicenv=Prod -EpicPortal -epicusername="Crazyninja9158" -epicuserid=c8914e218f6d45bbb9c9980c5385a6cc -epiclocale=en -epicsandboxid=9773aa1aa54f4f7b80e44bef04986cea
+Init: Base directory: D:\Epic Games\rocketleague\Binaries\Win64\
+[0001.31] Log: Purging 30-day cache '..\..\TAGame\Cache\WebCache\*.*'...
+[0001.74] Log: Purging 7-day cache 'D:\Epic Games\rocketleague\Binaries\Win64\..\..\TAGame\Logs\*.dmp'...
+[0001.75] Log: Purging 3-day cache 'D:\Epic Games\rocketleague\Binaries\Win64\..\..\TAGame\Logs\*.log'...
+[0001.76] Init: Computer: DESKTOP-HANK
+[0001.76] Init: User: henry
+[0001.76] Init: CPU Page size=4096, Processors=16
+[0001.76] Init: High frequency timer resolution =10.000000 MHz
+[0001.76] Init: Memory total: Physical=31.8GB (32GB approx) Pagefile=33.8GB Virtual=131072.0GB
+[0001.76] Init: Presizing for 159000 objects not considered by GC, pre-allocating 0 bytes.
+[0001.77] Init: Object subsystem initialized
+[0002.26] Log: Using feature set PrimeUpdate57
+[0002.38] Log: FOnlineSubsystemEOS: EOS version = 1.18.0.0-45084530
+[0002.38] DevOnline: EOS Platform CacheDirectory=C:\Users\henry\AppData\Local\Rocket League\
+[0002.56] DevOnline: EOSSDK-LogEOSUI: Hot key event ignored because there are no known users.
+[0002.57] Log: FEOSManager::UpdateNetworkStatus OnlineSubsystem is null.
+[0002.69] Log: Found D3D11 adapter 0: NVIDIA GeForce GTX 1060 6GB
+[0002.69] Log: Adapter has 6031MB of dedicated video memory, 0MB of dedicated system memory, and 16278MB of shared system memory
+[0002.70] Log: Found D3D11 adapter 1: Microsoft Basic Render Driver
+[0002.70] Log: Adapter has 0MB of dedicated video memory, 0MB of dedicated system memory, and 16278MB of shared system memory
+[0002.71] Log: Shader platform (RHI): PC-D3D-SM5
+[0002.74] Breadcrumbs: Startup_PreInit: 2.739
+[0002.76] Breadcrumbs: Startup_LoadGlobalShaders: 0.018
+[0013.59] Log: ProductDatabase_TA::InitProductLabels  0.01 sec total.
+[0013.65] Log: ProductDatabase_TA::UpdateAvailableProducts  0.06 sec total.
+[0013.66] Breadcrumbs: Startup_LoadScriptPackages: 10.907
+[0014.36] Breadcrumbs: Startup_LoadNonNativePackages: 0.697
+[0014.37] Log: 156773 objects as part of root set at end of initial load.
+[0014.37] Log: 0 out of 0 bytes used by permanent object pool.
+[0014.37] Log: ShaderCache load stats: AccumLoadSeconds=(3.218) ShadersLoaded=(447226) Duplicates=(30022)
+[0014.37] Log: Initializing Engine...
+[0014.37] Log: BuildID: -680142666 from GPsyonixBuildID
+[0014.47] SystemSettings: Loading PC Settings
+[0014.48] Breadcrumbs: Startup_BuildGuidCache: 0.119
+[0014.52] Log: Running hardware survey...
+[0014.52] Log: Wwise(R) SDK Version 2023.1.11 Build 8682. Copyright (c) 2006-2012 Audiokinetic Inc. / All Rights Reserved.
+[0014.64] Log: OS: Microsoft Windows 11 Home  (26200)
+[0014.64] Breadcrumbs: Startup_ClientInit: 0.164
+[0015.34] Log: WinSAT: 8.2 [9.3 CPU, 9.0 2D, 9.9 3D, 9.3 Mem, 8.2 Disk]
+[0015.34] Log: Processor: 13th Gen Intel(R) Core(TM) i5-13400F (Intel64 Family 6 Model 183 Stepping 1) 10 Cores, 16 Threads
+[0015.34] Log: Memory: 16.00GB
+[0015.34] Log: Memory: 16.00GB
+[0015.34] Log: VideoController: NVIDIA GeForce GTX 1060 6GB (32.0.15.8180)
+[0015.34] Log: Network Adapter: MediaTek Wi-Fi 6 MT7902LEN Wireless LAN Card
+[0015.34] Log: Disk C: 331.03GB free of 464.87GB
+[0015.34] Log: Disk D: 299.34GB free of 931.51GB
+[0015.34] Log: Sound Device: Realtek High Definition Audio
+[0015.34] Log: Sound Device: NVIDIA High Definition Audio
+[0015.34] Log: Sound Device: NVIDIA Virtual Audio Device (Wave Extensible) (WDM)
+[0015.34] Log: Sound Device: USB Audio Device
+[0015.34] Log: Hardware survey complete in 0.62 seconds.
+[0015.34] Log: Detected 1 GPUs for rendering
+[0015.53] Breadcrumbs: Startup_CreateViewport: 0.889
+[0015.53] DevOnline: Created named interface (RecentPlayersList) of type (Engine.OnlineRecentPlayersList)
+[0015.95] DevOnline: EOSSDK-LogEOSRTC: EOS_RTCAudio_GetAudioInputDevicesCount is deprecated. Use EOS_RTCAudio_QueryInputDevicesInformation with EOS_RTCAudio_GetInputDevicesCount instead.
+[0016.95] DevOnline: EOSSDK-LogEOSRTC: EOS_RTCAudio_GetAudioInputDeviceByIndex is deprecated. Use EOS_RTCAudio_QueryInputDevicesInformation with EOS_RTCAudio_CopyInputDeviceInformationByIndex instead.
+[0016.95] DevOnline: EOSSDK-LogEOSRTC: EOS_RTCAudio_GetAudioOutputDevicesCount is deprecated. Use EOS_RTCAudio_QueryOutputDevicesInformation with EOS_RTCAudio_GetOutputDevicesCount instead.
+[0016.95] DevOnline: EOSSDK-LogEOSRTC: EOS_RTCAudio_GetAudioOutputDeviceByIndex is deprecated. Use EOS_RTCAudio_QueryOutputDevicesInformation with EOS_RTCAudio_CopyOutputDeviceInformationByIndex instead.
+[0016.98] EOSGameClips: EOSGameClips: Activate called successfully.
+[0016.98] EOSGameClips: EOSGameClips: Audio initialized successfully.
+[0016.98] EOSGameClips: EOSGameClips: Subscribed to game clips status events successfully.
+[0016.98] EOSGameClips: EOSGameClips: Subscribed to user status events successfully.
+[0016.98] EOSGameClips: EOSGameClips: Successfully initialized!
+[0017.03] ScriptLog: PsyNet using environment DBE_Production Prod
+[0017.03] ScriptLog: [SonyPricingInfoConfig_TA] Pricing info  RL_PS_50_1000_Credits  has no data
+[0017.03] ScriptLog: [SonyPricingInfoConfig_TA] Pricing info  RL_PS_1050_2000_Credits  has no data
+[0017.03] ScriptLog: [SonyPricingInfoConfig_TA] Pricing info  RL_PS_2050_3000_Credits  has no data
+[0017.03] ScriptLog: [SonyPricingInfoConfig_TA] Pricing info  RL_PS_3050_4000_Credits  has no data
+[0017.03] ScriptLog: [SonyPricingInfoConfig_TA] Pricing info  RL_PS_4050_5000_Credits  has no data
+[0017.03] PsyNet: PsyNetConnection_X_0 disabled OSCS_ServiceUnavailable
+[0017.03] PsyNetStaticData: HandleCacheExpired
+[0017.03] PsyNetStaticData: HandleGetURL URL=(https://config.psynet.gg/v2/Config/BattleCars/-680142666/Prod/Epic/INT/)
+[0017.03] PsyNetStaticData: Blocking sync start
+[0017.04] DevOnline: WebRequest_X_0 SEND: https://config.psynet.gg/v2/Config/BattleCars/-680142666/Prod/Epic/INT/
+[0017.39] DevOnline: WebRequest_X_0 RECV: 200 
+[0017.40] Log: FCacheExportTask(..\..\TAGame\Cache\WebCache/aHR0cHM6Ly9jb25maWcucHN5bmV0LmdnL3YyL0NvbmZpZy9CYXR0bGVDYXJzLy02ODAxNDI2NjYvUHJvZC9FcGljL0lOVC8=) wrote 497573 bytes to memory
+[0017.40] PsyNetStaticData: Blocking sync complete. Elapsed=0.3611
+[0017.40] PsyNetStaticData: HandleDataChanged
+[0017.45] Log: ProductDatabase_TA::UpdateAvailableProducts  0.04 sec total.
+[0018.01] Log: ProductDatabase_TA::InitProductLabels  0.01 sec total.
+[0018.01] PsyNet: PsyNetConnection_X_0 enabled
+[0018.03] PsyNetStaticData: UpdateCacheTimerEnabled CacheTimer.bEnabled=(True)
+[0018.03] EOSGameClips: Construct Constructed EOSGameClipsManager_TA. Self=(EOSGameClipsManager_TA_0)
+[0018.03] AuthPsyNetVerbose: New auth error. Error 'OSCS_NotConnected'
+[0018.03] AuthPsyNetVerbose: OnlinePlayerAuthentication_TA_0 None Unknown|0|0 Logout
+[0018.03] PsyNet: PsyNetConnection_X_1 disabled OSCS_NotConnected
+[0018.03] AuthPsyNetVerbose: PsyNet connection status changed. Error 'OSCS_NotConnected'
+[0018.03] AuthPsyNetVerbose: New auth error. Error 'OSCS_NotConnected'
+[0018.03] AuthPsyNetVerbose: OnlinePlayerAuthentication_TA_0 LoggedOut Unknown|0|0 Logout
+[0018.04] AuthPlatformCritical: Initiating auth. Player num '0', Name '', Password length '0'
+[0018.04] ScriptLog: HandleBlockListStatusCreated Status=(PlatformBlockListStatus_0) ControllerId=(0)
+[0018.04] AuthEpicCritical: Sending Eos login request with Credentials '{Version '4', Id Length '0', Token Length '32', Type 'EOS_LCT_ExchangeCode', SystemAuthCredentialsOptions null? 'Null', ExternalType 'EOS_ECT_EPIC'}'
+[0018.09] SaveGame: Load Player.ControllerId=(0) SaveFileName=(..\..\TAGame\SaveDataEpic\DBE_Production\c8914e218f6d45bbb9c9980c5385a6cc.save)
+[0018.09] Breadcrumbs: Startup_InitOnlineSubsystem: 2.561
+[0018.10] DevNet: Browse: MENU_Main_p
+[0018.10] Log: LoadMap: MENU_Main_p
+[0018.10] Exit: XAudio2 Device shut down.
+[0018.13] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GameInfo_GFxMenu_SF.upk
+[0018.35] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFxSounds_MainMenu_SF.upk
+[0018.35] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_StartMenu_SF.upk
+[0018.37] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_MainMenu_SF.upk
+[0018.40] Log: Game class is 'GameInfo_GFxMenu_TA'
+[0018.43] Log: Bringing World menu_main_p.TheWorld up for play (0) at 2025.12.26-20.07.08
+[0018.43] Log: Flushing async loaders.
+[0018.93] Log: Flushed async loaders.
+[0018.93] Log: Bringing up level for play took: 0.518442
+[0018.93] PartyChallenge: UpdateChallengeProgressForCompetitive bChallengesComplete=(True) ChallengeState=(Challenge_Sync) bChallengeSync=(False) bChallengesAreValid=(False) Syncing
+[0019.34] Log: ########### Finished loading level: 1.243002 seconds
+[0019.37] Breadcrumbs: Startup_Browse: 1.280
+[0019.38] Log: Initializing Engine Completed
+[0019.38] Breadcrumbs: Startup_Total: 19.377
+[0019.47] MTXGarage: GFxData_MTXGarage::HandleSonyPricingInfoConfigChanged PricingArray Num :  0
+[0019.60] DevOnline: WebRequest_X_1 SEND: https://rl-cdn.psyonix.com/SpecialEvent/Images/FrostyFest/2025/RL_U57_FrostyFest_EventScreen_Logo_fw8dd.png
+[0019.61] DevOnline: WebRequest_X_2 SEND: https://rl-cdn.psyonix.com/SpecialEvent/Images/FrostyFest/2025/RL_U57_FrostyFest_EventScreen_fe987a.jpg
+[0019.61] DevOnline: WebRequest_X_3 SEND: https://rl-cdn.psyonix.com/LogoImages/S21/RL_U57_S21_Logo_1024x1024_EN.png
+[0019.61] SaveGame: HandleDataLoaded Result.Code=(BasicLoadResult_Success)
+[0019.61] ScriptLog: NetworkSave_TA_0 ApplySettings ReplicationRate=60 NetSpeed=15000 InputRate=20
+[0021.62] SaveData: Profile_TA_0 OnLoaded LocalID=(0)
+[0021.62] ScriptLog: GetDLCProducts, UnlockedDLCList=
+[0021.69] ScriptLog: GetDLCProducts, UnlockedDLCList=
+[0021.69] SaveGame: LocalPlayer_TA_0 HandleSaveDataLoaded 
+[0021.71] FTECritical: [GFx] Changed active tutorial from 'null' to 'NONE'. Tutorial active? 'false', New checkpoint active? 'false'
+[0021.71] FTEVerbose: Checkpoint 'None' attempted completion while the FTE isn't active!
+[0021.72] Log: Flushing async loaders.
+[0023.87] Log: Flushed async loaders.
+[0023.87] Warning: Warning, Material hat_flyingcarpet.Whale_FlyingCarpet_MAT missing bUsedWithStaticLighting=True!
+[0023.87] Warning: Warning, Material hat_flyingcarpet.Whale_FlyingCarpet_MAT missing bUsedWithStaticLighting=True!
+[0023.87] Warning: Warning, Material hat_flyingcarpet.Whale_FlyingCarpet_MAT missing bUsedWithStaticLighting=True!
+[0023.87] Warning: Warning, Material hat_flyingcarpet.Whale_FlyingCarpet_MAT missing bUsedWithStaticLighting=True!
+[0023.88] Warning: Warning, Material hat_flyingcarpet.Whale_FlyingCarpet_MAT missing bUsedWithStaticLighting=True!
+[0023.88] Warning: Warning, Material hat_flyingcarpet.Whale_FlyingCarpet_MAT missing bUsedWithStaticLighting=True!
+[0023.88] Warning: Warning, Material hat_flyingcarpet.Whale_FlyingCarpet_MAT missing bUsedWithStaticLighting=True!
+[0023.88] Warning: Warning, Material hat_flyingcarpet.Whale_FlyingCarpet_MAT missing bUsedWithStaticLighting=True!
+[0024.12] XPGatedPlaylists: Not currently in a party.
+[0024.18] DevOnline: EOSSDK-LogEOSGameClips: Recording supported and available.
+[0024.18] EOSGameClips: EOSGameClips: Availability changed from Pending to Available.
+[0024.18] Log: RPC Error (failure): Service=Filters/FilterContent, Type=OSCS_NotConnected, Code=-1, Message=
+[0024.41] DevOnline: WebRequest_X_2 RECV: 304 
+[0024.45] DevOnline: WebRequest_X_1 RECV: 304 
+[0024.45] DevOnline: WebRequest_X_3 RECV: 304 
+[0025.87] Log: Flushing async loaders.
+[0026.12] Log: Flushed async loaders.
+[0027.21] AuthEpicCritical: Eos login result 'EOS_Success' for player '0'
+[0027.81] AuthEpicCritical: Connect login result 'EOS_Success' for player 'c8914e218f6d45bbb9c9980c5385a6cc', local num '0'
+[0027.82] AuthPlatformCritical: Login status changed for player '0' to 'LS_LoggedIn'
+[0027.82] AuthPlatformVerbose: Login attempt concluded
+[0027.82] FTEVerbose: [GFx] EULA sync started, waiting for response.
+[0027.82] DevOnline: WebRequest_X_4 SEND: https://api.epicgames.dev/epic/id/v2/clientEula
+[0027.82] AuthEpicVerbose: Requesting cabined status for player '0'
+[0027.82] DevOnline: WebRequest_X_5 SEND: https://api.epicgames.dev/epic/id/v1/accounts?accountId=c8914e218f6d45bbb9c9980c5385a6cc
+[0027.82] PsyNet: PsyNetConnection_X_1 enabled
+[0027.82] AuthPsyNetVerbose: PsyNet connection status changed. Error 'None'
+[0027.82] AuthPsyNetVerbose: Transitioning to state 'RequestAuthCode'
+[0027.82] AuthPsyNetCritical: Requesting auth ticket from platform for 'Epic|c8914e218f6d45bbb9c9980c5385a6cc|0'
+[0027.82] AuthPsyNetCritical: Platform auth ticket completed with success 'True'
+[0027.82] AuthPsyNetVerbose: Transitioning to state 'SendLoginRequest'
+[0027.82] AuthPsyNetCritical: Sending login RPC for player 'c8914e218f6d45bbb9c9980c5385a6cc' Auth ticket required? 'True'
+[0027.82] AuthPsyNetCritical: Primary player ID? 'Epic|c8914e218f6d45bbb9c9980c5385a6cc|0' Logging In PlayerID 'c8914e218f6d45bbb9c9980c5385a6cc'
+[0027.82] Party: HandleLocalPlayerLoginStatusChanged PlayerName=Crazyninja9158 PlayerID=Epic|c8914e218f6d45bbb9c9980c5385a6cc|0 LoginStatus=LS_LoggedIn IsPrimary=True IsInParty=False
+[0027.91] PsyNet: HTTP send ID=PsyNetMessage_X_0 Message=PsyNetMessage_X_0
+[0027.91] DevOnline: WebRequest_X_6 SEND: https://api.rlpp.psynet.gg/rpc/Auth/AuthPlayer/v2
+[0027.91] XPGatedPlaylists: Not currently in a party.
+[0028.59] DevOnline: WebRequest_X_4 RECV: 200 
+[0028.59] DevOnline: WebRequest_X_7 SEND: https://eulatracking-public-service-prod06.ol.epicgames.com/eulatracking/api/eos/v1/agreements/epicgames_tos/identities/c8914e218f6d45bbb9c9980c5385a6cc?locale=en
+[0028.59] DevOnline: WebRequest_X_5 RECV: 200 
+[0028.59] AuthEpicVerbose: Cabined request completed for user '0' with result 'False', Error 'None'
+[0028.59] ScriptLog: ChatFilterManager HandleSaveLoaded: [Error: Type:None] 
+[0028.59] ScriptLog: ChatFilterManager: Updating Permissions for player LocalPlayer_TA_0
+[0028.59] ScriptLog: ChatFilterManager: Updating MostRestrictiveVoiceFilter [Save: ChatFilter_None] [Current: ChatFilter_All
+[0028.59] ScriptLog: ChatFilterManager: Updating Permissions for player LocalPlayer_TA_0
+[0028.59] ScriptLog: ChatFilterManager: Updating MostRestrictiveVoiceFilter [Save: ChatFilter_None] [Current: ChatFilter_All
+[0028.59] XPGatedPlaylists: Not currently in a party.
+[0028.62] Log: [HandleVoiceModerationAgreementCallback] EpicAccountId=c8914e218f6d45bbb9c9980c5385a6cc bIsAccepted=1 bHasResponse=1 bNewAgreement=0
+[0028.86] DevOnline: WebRequest_X_6 RECV: 200 
+[0028.86] PsyNet: HTTP recv ID=PsyNetMessage_X_0 Message=PsyNetMessage_X_1
+[0028.86] DevOnline: WebRequest_X_7 RECV: 204 
+[0028.86] Log: Failed to parse JSON: offset:'0' 'The document is empty.'
+[0028.86] Log: UJSONSerializer_X::DecodeObject() Failed: Object=EulaTextResponse Transient.EulaTextResponse_0
+Json:
+
+[0028.86] DevOnline: WebRequest_X_8 SEND: https://eulatracking-public-service-prod06.ol.epicgames.com/eulatracking/api/eos/v1/agreements/epicgames_tos?locale=en
+[0028.86] FTEVerbose: [GFx] EULA sync response received.
+[0028.87] AuthPsyNetCritical: PsyNet auth RPC succeeded for player 'c8914e218f6d45bbb9c9980c5385a6cc'
+[0028.87] AuthPsyNetVerbose: Transitioning to state 'LoggedIn'
+[0028.87] AuthPsyNetCritical: Login successful for player 'c8914e218f6d45bbb9c9980c5385a6cc'
+[0028.87] Auth: OnlinePlayer_TA_0 OnlinePlayerAuthentication_TA_0 HandleAuthLoginChange Auth.bLoggedIn=(True)
+[0028.87] PsyNet: Enabling PerCon
+[0028.87] PsyNet: PsyNetConnection_X_1 SetAuthorized bAuthorized=True
+[0028.87] RankedReconnect: LocalPlayer_TA_0.CheckForRankedReconnect() bOpenedStartMenu=(False) IsMenuLevel=(True) bLoggedIn=(True) IsPrimaryPlayer=(True) RankedReconnectAvailable=(False) EpochTime=(0) EpochNow=(1766801237) TimeSince=(1766801237) ReconnectTimeoutSeconds=(900) Reservation=()
+[0028.98] XPGatedPlaylists: Not currently in a party.
+[0029.01] DevOnline: EOSSDK-LogEOSUI: Social Overlay: HandleFriendsStateUpdateRequest - Sanitized display name is not set!
+[0029.01] DevOnline: EOSSDK-LogEOSUI: Social Overlay: HandleFriendsStateUpdateRequest - Sanitized display name is not set!
+[0029.01] DevOnline: EOSSDK-LogEOSUI: Social Overlay: HandleFriendsStateUpdateRequest - Sanitized display name is not set!
+[0029.01] DevOnline: EOSSDK-LogEOSUI: Social Overlay: HandleFriendsStateUpdateRequest - Sanitized display name is not set!
+[0029.01] DevOnline: EOSSDK-LogEOSUI: Social Overlay: HandleFriendsStateUpdateRequest - Sanitized display name is not set!
+[0029.01] DevOnline: EOSSDK-LogEOSUI: Social Overlay: HandleFriendsStateUpdateRequest - Sanitized display name is not set!
+[0029.01] DevOnline: EOSSDK-LogEOSUI: Social Overlay: HandleFriendsStateUpdateRequest - Sanitized display name is not set!
+[0029.01] DevOnline: EOSSDK-LogEOSUI: Social Overlay: HandleFriendsStateUpdateRequest - Sanitized display name is not set!
+[0029.01] DevOnline: EOSSDK-LogEOSUI: Social Overlay: HandleFriendsStateUpdateRequest - Sanitized display name is not set!
+[0029.01] DevOnline: EOSSDK-LogEOSUI: Social Overlay: HandleFriendsStateUpdateRequest - Sanitized display name is not set!
+[0029.01] DevOnline: EOSSDK-LogEOSUI: Social Overlay: HandleFriendsStateUpdateRequest - Sanitized display name is not set!
+[0029.01] DevOnline: EOSSDK-LogEOSUI: Social Overlay: HandleFriendsStateUpdateRequest - Sanitized display name is not set!
+[0029.06] PsyNet: PsyNetMessengerWebSocket_X_0 Connected
+[0029.06] PsyNet: PsyNetConnection_X_1 UpdateConnectionState bConnected=(True) bFreshConnection=(True)
+[0029.06] DevOnline: WebRequest_X_9 SEND: https://api.kws.ol.epicgames.com/v1/epic-settings/public/users/c8914e218f6d45bbb9c9980c5385a6cc/values?game=rl
+[0029.06] DevOnline: EOSSDK-LogEOSRTC: EOS_RTCAudio_SetAudioInputSettings is deprecated. Use EOS_RTCAudio_SetInputDeviceSettings instead.
+[0029.08] DevOnline: EOSSDK-LogEOSRTC: EOS_RTCAudio_SetAudioOutputSettings is deprecated. Use EOS_RTCAudio_SetOutputDeviceSettings instead.
+[0029.08] DevOnline: WebRequest_X_10 SEND: https://api.epicgames.dev/epic/friends/v1/c8914e218f6d45bbb9c9980c5385a6cc/blocklist
+[0029.09] DevOnline: PlayerDataStorage_QueryFileList: Beginning to query files. User=(c8914e218f6d45bbb9c9980c5385a6cc)
+[0029.09] PsyNetBeaconDetail_X: PsyNetBeacon_X_0 SetPsyNetConnection InPsyNetConnection=(PsyNetConnection_X_1)
+[0029.09] PsyNet: PsyNetConnection_X_1 UpdateConnectionState bPerConConnected=(True)
+[0029.09] DevOnline: WebRequest_X_8 RECV: 200 
+[0029.10] DevOnline: WebRequest_X_11 SEND: https://publickey-service-live.ecosec.on.epicgames.com/publickey/v2/eas/
+[0029.16] DevOnline: WebRequest_X_10 RECV: 200 
+[0029.24] DevOnline: PlayerDataStorage_QueryFileList: Finished querying files. User=(c8914e218f6d45bbb9c9980c5385a6cc) Success=(1)
+[0029.24] DevOnline: PlayerDataStorage_ReadFile: Beginning to download file. User=(c8914e218f6d45bbb9c9980c5385a6cc) FileName=(RLSaveData)
+[0029.27] DevOnline: WebRequest_X_9 RECV: 200 
+[0029.27] ScriptLog: Setting.Namespace: chat, Setting.SettingName: enhanced-text-reporting, Setting.EffectiveValue: recording
+[0029.27] EOSPermissions: NS=chat SN=enhanced-text-reporting PL=null EL=recording DV=recording IV=1
+[0029.27] ScriptLog: Setting.Namespace: chat, Setting.SettingName: enhanced-voice-reporting, Setting.EffectiveValue: recording
+[0029.27] EOSPermissions: NS=chat SN=enhanced-voice-reporting PL=null EL=recording DV=recording IV=1
+[0029.27] ScriptLog: Setting.Namespace: chat, Setting.SettingName: filter-out-mature-language, Setting.EffectiveValue: True
+[0029.27] EOSPermissions: NS=chat SN=filter-out-mature-language PL=True EL=True DV=True IV=True
+[0029.27] ScriptLog: Setting.Namespace: chat, Setting.SettingName: text, Setting.EffectiveValue: nobody
+[0029.27] EOSPermissions: NS=chat SN=text PL=3 EL=3 DV=3 IV=3
+[0029.27] ScriptLog: Setting.Namespace: chat, Setting.SettingName: voice, Setting.EffectiveValue: nobody
+[0029.27] EOSPermissions: NS=chat SN=voice PL=1 EL=3 DV=3 IV=3
+[0029.27] ScriptLog: Setting.Namespace: prm, Setting.SettingName: experience, Setting.EffectiveValue: False
+[0029.27] ScriptLog: Setting.Namespace: prm, Setting.SettingName: marketing, Setting.EffectiveValue: False
+[0029.27] EOSPermissions: NS=prm SN=marketing PL=null EL=False DV=False IV=False
+[0029.27] ScriptLog: Setting.Namespace: profile, Setting.SettingName: p2p-trading, Setting.EffectiveValue: nobody
+[0029.27] ScriptLog: Setting.Namespace: profile, Setting.SettingName: require-pin-to-add-friend, Setting.EffectiveValue: True
+[0029.27] EOSPermissions: NS=profile SN=require-pin-to-add-friend PL=True EL=null DV=False IV=True
+[0029.27] ScriptLog: Setting.Namespace: profile, Setting.SettingName: show-price-in-currency, Setting.EffectiveValue: False
+[0029.27] EOSPermissions: NS=profile SN=show-price-in-currency PL=null EL=null DV=False IV=False
+[0029.27] ScriptLog: Setting.Namespace: profile, Setting.SettingName: show-row-modal, Setting.EffectiveValue: False
+[0029.27] EOSPermissions: NS=profile SN=show-row-modal PL=null EL=null DV=False IV=False
+[0029.27] ScriptLog: Setting.Namespace: stats, Setting.SettingName: show-in-leaderboard, Setting.EffectiveValue: False
+[0029.27] MTXGarage: GFxData_MTXGarage_TA::HandlePlayerPermissionsSet
+[0029.27] MTXGarage: [GetVCPacks]
+[0029.27] MTXGarage: Requesting catalog 'MTX_RocketBucks'
+[0029.27] MTXGarage: [SendOnlineRequest] Category:MTX_RocketBucks EPE:True RP:False RoW:False JD:False
+[0029.27] MTXGarage: [SendOnlineRequest] Additional Category:MTX_ExactAmountVCPack
+[0029.30] ScriptLog: ListenForBlockListDownloaded PrimaryStatus=(PlatformBlockListStatus_0) PrimaryStatus.DownloadStatus=(EB_Pending)
+[0029.32] DevOnline: WebRequest_X_11 RECV: 200 
+[0029.32] TextMod: Registered key for c8914e218f6d45bbb9c9980c5385a6cc
+[0029.37] ScriptLog: HandleStatusChanged PrimaryStatus.DownloadStatus=(EB_Success) ControllerId=(0)
+[0029.41] DevOnline: WebRequest_X_12 SEND: https://rl-cdn.psyonix.com/ChallengeBanners/NUX_Popup_Octane.png
+[0029.41] DevOnline: WebRequest_X_13 SEND: https://rl-cdn.psyonix.com/ChallengeIcons/Challenge_Play.jpg
+[0029.41] DevOnline: WebRequest_X_14 SEND: https://rl-cdn.psyonix.com/SpecialEvent/Images/FrostyFest/2025/RL_U57_FrostyFest_EventWidget_789asfdvy.png
+[0029.42] DevOnline: WebRequest_X_15 SEND: https://rl-cdn.psyonix.com/SpecialEvent/Images/FrostyFest/2025/RL_U57_FrostyFest_EventDashboard_8uh.png
+[0029.42] DevOnline: WebRequest_X_16 SEND: https://rl-cdn.psyonix.com/ChallengeBanners/Season_imagery_Reward.png
+[0029.42] DevOnline: WebRequest_X_17 SEND: https://rl-cdn.psyonix.com/ChallengeIcons/Challenges_DropReward_Comp_9284754.png
+[0029.42] DevOnline: WebRequest_X_18 SEND: https://rl-cdn.psyonix.com/Playlists/Images/Finals/rl_pong-hockey_playlist-details-image_fse8u.jpg
+[0029.44] DevOnline: WebRequest_X_19 SEND: https://rl-cdn.psyonix.com/Playlists/Images/rl_event_mode_bg_beachball.jpg
+[0029.49] DevOnline: WebRequest_X_12 RECV: 304 
+[0029.49] DevOnline: WebRequest_X_13 RECV: 304 
+[0029.70] DevOnline: WebRequest_X_14 RECV: 304 
+[0029.70] DevOnline: WebRequest_X_15 RECV: 304 
+[0029.70] DevOnline: WebRequest_X_16 RECV: 304 
+[0029.70] DevOnline: WebRequest_X_17 RECV: 304 
+[0029.70] DevOnline: WebRequest_X_19 RECV: 304 
+[0029.70] DevOnline: EOSSDK-LogEOSRTC: TickTracker Tick is delayed. TimePeriod=[10.130893s]  TickIntervalThreshold=[0.100000s] MaxTickInterval=[0.190080s] MaxExecutionTime=[0.015254s] TicksCount=[88] ExpectedTicksCount=[1013]
+[0029.82] MTXGarage: [HandleAllGetCatalogResponseComplete] CatalogInfoItems.Length=4 CatalogInfoExactPacks.Length=97 CombinedInfoItems.Length=101 PriceRequests.Length=101
+[0029.84] ScriptLog: RegionPinger_X_0 PingRegions ("13.244.193.134:7703","43.199.32.38:7877","35.76.42.160:7875","13.234.240.254:7919","54.169.96.141:7803","3.25.158.30:7989","18.156.235.101:7915","13.50.39.140:8099","54.171.93.72:7931","18.170.206.128:8181","15.237.29.31:8089","16.24.9.145:7931","15.228.135.230:7781","44.197.165.20:7867","3.144.64.52:7949","18.88.18.123:7809","3.101.97.180:8035","44.234.185.37:7807")
+[0029.86] DevOnline: WebRequest_X_18 RECV: 200 
+[0029.87] Log: FCacheExportTask(..\..\TAGame\Cache\WebCache/aHR0cHM6Ly9ybC1jZG4ucHN5b25peC5jb20vUGxheWxpc3RzL0ltYWdlcy9GaW5hbHMvcmxfcG9uZy1ob2NrZXlfcGxheWxpc3QtZGV0YWlscy1pbWFnZV9mc2U4dS5qcGc=) wrote 302601 bytes to memory
+[0029.87] PartyChallenge: UpdateChallengeProgressForCompetitive bChallengesComplete=(True) ChallengeState=(Challenge_Sync) bChallengeSync=(False) bChallengesAreValid=(False) Syncing
+[0029.87] PartyChallenge: UpdateChallengeProgressForCompetitive bChallengesComplete=(True) ChallengeState=(Challenge_Success) bChallengeSync=(True) bChallengesAreValid=(True) Complete
+[0030.02] DevOnline: PlayerDataStorage_ReadFile: File download complete. User=(c8914e218f6d45bbb9c9980c5385a6cc) FileName=(RLSaveData) Success=(1)
+[0030.02] EOSSync: HandleFileReadComplete LocalSaveTick: 1854
+[0030.02] EOSSync: HandleFileReadComplete OnlineSaveTick: 1847
+[0030.02] EOSSync: HandleFileReadComplete Local Save is up to date, keeping this file
+[0030.04] ScriptLog: NewProductIDs128: 
+[0030.04] ScriptLog: GetDLCProducts, UnlockedDLCList=
+[0030.04] AuthEpicVerbose: Epic save data loaded
+[0030.04] AuthEpicVerbose: [GFx] Epic login changed. m_uiState:StartMenu bPromptParentalConsent:false bPromptToChoosePrimaryAccount:false bEpicSaveDataLoaded:true bPlatformLinked:true
+[0030.04] ScriptLog: GetDLCProducts, UnlockedDLCList=
+[0030.26] MTXGarage: [ProcessQueriedCatalog] CatalogCacheEntry.Category=MTX_RocketBucks CatalogCategory=MTX_None
+[0030.26] MTXGarage: [ValidatePricingTable] PASS
+ Context: VCFactor=50 VCMaxExactPack=5000 Category=RocketBucks Length=101 EPE=True
+[0030.26] MTXGarage: [ProcessQueriedCatalog] First condition | PriceInfoItems.Length: 101
+[0030.26] MTXGarage: [TriggerCatalogReadyEvents] bTriggerUICallback: False bCatalogQuerySuccess True
+[0031.08] Matchmaking: All Regions Pinged: USE (1.0000),USC (1.0000),USW (1.0000),EU (1.0000),ASC (1.0000),ASM (1.0000),JPN (1.0000),ME (1.0000),OCE (1.0000),SAF (1.0000),SAM (1.0000),IND (1.0000),SAF1 (0.2667),ASC1 (0.2264),JPN1 (0.1833),IND1 (0.2500),ASM1 (0.2577),OCE1 (0.2070),EU5 (0.1333),EU1 (0.1333),EU3 (0.1333),EU7 (0.1000),EU9 (0.1167),ME1 (0.2035),SAM1 (0.1500),USE1 (0.0833),USE3 (0.0678),USC1 (0.0833),USW1 (0.0667),USW3 (0.0833)
+[0031.08] Log: FCacheExportTask(..\..\TAGame\Cache\RegionCache.cache) wrote 1713 bytes to memory
+[0031.36] EOSVoice: HandleFriendsListChanged
+[0031.73] FTEVerbose: [GFx] Checking FTE progress: Shown login flow 'false', Legal modal valid? 'true', Online? 'true', Cabined state '0', Legacy state '1'
+[0031.73] FTEDev: Trying to start FTE Group Prime_InitialStartup which is already completed and cannot be restarted CurrentActiveGroup.bCanBeDoneAgain=(False) bIgnoreCompletion=(False)
+[0031.73] AuthEpicVerbose: [GFx] Showing login flow. Platform linked? 'true' Prompt for epic link? 'false' Prompt for primary? 'false' Prompt for parental consent? 'false' Epic data loaded? 'true' Showing epic flow? 'false'
+[0031.73] AuthEpicVerbose: [GFx] Epic flow completed 'false'
+[0031.73] FTEVerbose: [GFx] Checking FTE progress: Shown login flow 'true', Legal modal valid? 'true', Online? 'true', Cabined state '0', Legacy state '1'
+[0031.73] FTEDev: Trying to start FTE Group Prime_InitialStartup which is already completed and cannot be restarted CurrentActiveGroup.bCanBeDoneAgain=(False) bIgnoreCompletion=(False)
+[0031.73] FTEVerbose: [GFx] Checking FTE progress: Shown login flow 'true', Legal modal valid? 'true', Online? 'true', Cabined state '0', Legacy state '1'
+[0031.73] FTEDev: Trying to start FTE Group Prime_InitialStartup which is already completed and cannot be restarted CurrentActiveGroup.bCanBeDoneAgain=(False) bIgnoreCompletion=(False)
+[0031.73] FTEVerbose: [GFx] Checking FTE progress: Shown login flow 'true', Legal modal valid? 'true', Online? 'true', Cabined state '0', Legacy state '1'
+[0031.73] FTEDev: Trying to start FTE Group Prime_InitialStartup which is already completed and cannot be restarted CurrentActiveGroup.bCanBeDoneAgain=(False) bIgnoreCompletion=(False)
+[0031.73] FTEVerbose: [GFx] Checking FTE progress: Shown login flow 'true', Legal modal valid? 'true', Online? 'true', Cabined state '0', Legacy state '1'
+[0031.73] FTEDev: Trying to start FTE Group Prime_InitialStartup which is already completed and cannot be restarted CurrentActiveGroup.bCanBeDoneAgain=(False) bIgnoreCompletion=(False)
+[0031.74] FTEVerbose: [GFx] Checking FTE progress: Shown login flow 'true', Legal modal valid? 'true', Online? 'true', Cabined state '0', Legacy state '1'
+[0031.74] FTEDev: Trying to start FTE Group Prime_InitialStartup which is already completed and cannot be restarted CurrentActiveGroup.bCanBeDoneAgain=(False) bIgnoreCompletion=(False)
+[0031.81] Legacy: State Set
+[0031.81] FTEVerbose: [GFx] Checking FTE progress: Shown login flow 'true', Legal modal valid? 'true', Online? 'true', Cabined state '0', Legacy state '3'
+[0031.81] FTEDev: Trying to start FTE Group Prime_InitialStartup which is already completed and cannot be restarted CurrentActiveGroup.bCanBeDoneAgain=(False) bIgnoreCompletion=(False)
+[0031.81] FTE: Starting Group:Prime_LegalText at Checkpoint:FTE_PrimaryPlayerIsXboxGuest
+[0031.81] FTE: CompleteCheckpoint GroupName=(Prime_LegalText) CheckpointName=(FTE_PrimaryPlayerIsXboxGuest)
+[0031.81] FTE: Moving to Checkpoint:FTE_PrivacyPolicy
+[0031.83] DevOnline: WebRequest_X_20 SEND: https://rl-cdn.psyonix.com/Legal/PC/PrivacyPolicy/INT.txt
+[0031.83] DevOnline: WebRequest_X_21 SEND: https://rl-cdn.psyonix.com/Legal/PC/ToS/INT.txt
+[0031.83] DevOnline: WebRequest_X_22 SEND: https://rl-cdn.psyonix.com/Legal/PC/SCT/INT.txt
+[0031.83] DevOnline: WebRequest_X_23 SEND: https://rl-cdn.psyonix.com/Legal/PC/PaymentServices/INT.txt
+[0031.83] FTECritical: [GFx] Changed active tutorial from 'null' to 'FTE_PRIVACYPOLICY'. Tutorial active? 'false', New checkpoint active? 'true'
+[0031.83] FTEVerbose: [GFx] Checking FTE progress: Shown login flow 'true', Legal modal valid? 'true', Online? 'true', Cabined state '0', Legacy state '3'
+[0031.83] FTEDev: Trying to start FTE Group Prime_InitialStartup while another Group Prime_LegalText is active
+[0031.83] FTE: CompleteCheckpoint GroupName=(Prime_LegalText) CheckpointName=(FTE_PrivacyPolicy)
+[0031.83] FTE: Moving to Checkpoint:FTE_EulaText
+[0031.83] FTEVerbose: [GFx] Checking FTE progress: Shown login flow 'true', Legal modal valid? 'true', Online? 'true', Cabined state '0', Legacy state '3'
+[0031.83] FTEDev: Trying to start FTE Group Prime_InitialStartup while another Group Prime_LegalText is active
+[0031.83] Eula: RequiresAcceptance? EulaConfig?.bRequiresAcceptance=(True) GetUISave()?.Contains('bAcceptedOfflineEULA')=(False) Eula.SyncState=(LSS_Accepted)
+[0031.83] FTE: CompleteCheckpoint GroupName=(Prime_LegalText) CheckpointName=(FTE_EulaText)
+[0031.83] FTE: CompleteActiveGroup GroupName:Prime_LegalText
+[0031.84] FTECritical: [GFx] Changed active tutorial from 'FTE_PRIVACYPOLICY' to 'NONE'. Tutorial active? 'false', New checkpoint active? 'false'
+[0031.84] FTEVerbose: Checkpoint 'None' attempted completion while the FTE isn't active!
+[0031.84] FTEVerbose: [GFx] Checking FTE progress: Shown login flow 'true', Legal modal valid? 'true', Online? 'true', Cabined state '0', Legacy state '3'
+[0031.84] FTEDev: Trying to start FTE Group Prime_InitialStartup which is already completed and cannot be restarted CurrentActiveGroup.bCanBeDoneAgain=(False) bIgnoreCompletion=(False)
+[0031.84] FTEDev: Trying to start FTE Group Prime_FreeToPlayTutorial_1 which is already completed and cannot be restarted CurrentActiveGroup.bCanBeDoneAgain=(False) bIgnoreCompletion=(False)
+[0031.84] FTEVerbose: [GFx] Checking FTE progress: Shown login flow 'true', Legal modal valid? 'true', Online? 'true', Cabined state '0', Legacy state '3'
+[0031.84] FTEDev: Trying to start FTE Group Prime_InitialStartup which is already completed and cannot be restarted CurrentActiveGroup.bCanBeDoneAgain=(False) bIgnoreCompletion=(False)
+[0031.84] FTEDev: Trying to start FTE Group Prime_FreeToPlayTutorial_1 which is already completed and cannot be restarted CurrentActiveGroup.bCanBeDoneAgain=(False) bIgnoreCompletion=(False)
+[0031.86] Eula: RequiresAcceptance? EulaConfig?.bRequiresAcceptance=(True) GetUISave()?.Contains('bAcceptedOfflineEULA')=(False) Eula.SyncState=(LSS_Accepted)
+[0031.86] AuthEpicVerbose: [GFx] Epic login changed. m_uiState:MainMenu bPromptParentalConsent:false bPromptToChoosePrimaryAccount:false bEpicSaveDataLoaded:false bPlatformLinked:false
+[0031.86] FTEDev: Trying to start FTE Group Prime_MatchComplete which is already completed and cannot be restarted CurrentActiveGroup.bCanBeDoneAgain=(False) bIgnoreCompletion=(False)
+[0031.86] FTEDev: Group Prime_LegacyUpdate Is not meant for users of type FTESave.LegacyGroupType=(LGT_NewUser)
+[0031.88] DevOnline: WebRequest_X_22 RECV: 304 
+[0031.90] DevOnline: WebRequest_X_23 RECV: 304 
+[0031.92] RankedReconnect: LocalPlayer_TA_0.CheckForRankedReconnect() bOpenedStartMenu=(True) IsMenuLevel=(True) bLoggedIn=(True) IsPrimaryPlayer=(True) RankedReconnectAvailable=(False) EpochTime=(0) EpochNow=(1766801240) TimeSince=(1766801240) ReconnectTimeoutSeconds=(900) Reservation=()
+[0031.92] MTX: ConditionalClaimEntitlements bAllowEntitlements=(True) bClaimingEntitlements=(False) bEntitlementsDirty=(True) PsyNetConnected=(True) SplitscreenID=(0) bMtxCodeExpired=(False)
+[0031.92] MTX: HandleMtxCode bSuccess=True
+[0031.92] Online: TryToPlayOnline ControllerID=(-1)
+[0031.97] Online: HandlePrivilegeCheckFinished PrivilegeCheck.bHasRestriction=(False)
+[0031.97] Online: HandlePrivilegeCheck PrivilegeCheck.bHasRestriction=(False)
+[0031.97] DevOnline: WebRequest_X_20 RECV: 304 
+[0031.97] DevOnline: WebRequest_X_21 RECV: 304 
+[0031.99] Legacy: State Set
+[0031.99] Log: FSaveDataExportTask(0) wrote 455148 bytes to memory
+[0031.99] Log: SaveGameDataAsync game thread time: 3 ms
+[0031.99] DevOnline: WebRequest_X_24 SEND: https://rl-cdn.psyonix.com/EsportsIcons/EsportsButtonIcon_Thistle_puaijfh.png
+[0032.01] Log: Deleting old save file ..\..\TAGame\SaveDataEpic\DBE_Production\c8914e218f6d45bbb9c9980c5385a6cc.save
+[0032.01] Log: SaveDataExport(0): Finished - File:[..\..\TAGame\SaveDataEpic\DBE_Production\c8914e218f6d45bbb9c9980c5385a6cc_2.save] Result:[1]
+[0032.01] DevOnline: WebRequest_X_25 SEND: https://rl-cdn.psyonix.com/Blog/Images/FNEV_39-11_DeLorean_3panel_672x840.png
+[0032.03] DevOnline: WebRequest_X_26 SEND: https://rl-cdn.psyonix.com/Blog/Images/RL_U57_FrostyFest_3panel_Key_672x840.png
+[0032.03] DevOnline: WebRequest_X_27 SEND: https://rl-cdn.psyonix.com/Blog/Images/FNEV_39-11_Krabby-Patty-Wagon_3panel_672x840.png
+[0032.04] DevOnline: WebRequest_X_24 RECV: 304 
+[0032.08] DevOnline: WebRequest_X_26 RECV: 304 
+[0032.08] DevOnline: WebRequest_X_27 RECV: 304 
+[0032.14] DevOnline: WebRequest_X_25 RECV: 200 
+[0032.15] Log: FCacheExportTask(..\..\TAGame\Cache\WebCache/aHR0cHM6Ly9ybC1jZG4ucHN5b25peC5jb20vQmxvZy9JbWFnZXMvRk5FVl8zOS0xMV9EZUxvcmVhbl8zcGFuZWxfNjcyeDg0MC5wbmc=) wrote 507186 bytes to memory
+[0032.19] MTX: HandleClaimSuccess Products=0
+[0039.71] DevOnline: EOSSDK-LogEOSRTC: TickTracker Tick is delayed. TimePeriod=[10.006753s]  TickIntervalThreshold=[0.100000s] MaxTickInterval=[0.105708s] MaxExecutionTime=[0.000061s] TicksCount=[546] ExpectedTicksCount=[1000]
+[0047.24] Online: TryToPlayOnline ControllerID=(-1)
+[0047.26] Online: HandlePrivilegeCheckFinished PrivilegeCheck.bHasRestriction=(False)
+[0047.26] Prime24121: StartSearch.PreferredRegions.Length 0
+[0047.26] Matchmaking: OnlineGameMatchmaking_X_0 OnlineGameMatchmaking_X -> PingRegions
+[0047.26] Matchmaking: OnlineGameMatchmaking_X_0 PingRegions -> Searching
+[0047.26] Prime24121: AddRecommendedServers.PreferredRegions.Length 5
+[0047.26] Prime24121: HandleRegionsPinged.PreferredRegions.Length 5
+[0047.26] Matchmaking: OnlineGameMatchmaking_X::RecordStart
+[0047.26] Matchmaking: Pre-divide PartyLeaderMMR: 16.7761
+[0047.26] Matchmaking: Post-divide PartyLeaderMMR: 16.7761
+[0047.26] Matchmaking: PartyLeaderTier=(9)
+[0047.26] Matchmaking: StartMatchmaking at 2025-12-27 02:07:36 in USW1,USW3,USE3,USE1,USC1 for playlists 3 on game server 
+[0047.26] Matchmaking: Creating RPC_StartMatchmaking_X
+[0047.26] Matchmaking: PreferredRegions.Length=(5) PreferredPlaylists.Length=(1) Party.GetOrderedPartyMemberIDs().Length=(1)
+[0047.26] Matchmaking: SecondsSearching=(0) CurrentServerID=() bDisableCrossplay=(False) bIgnoreSkill=(False)
+[0047.34] Matchmaking: Matchmaking RPC succeeded.
+[0047.34] Matchmaking: EstimatedQueueTime=(30.0000)
+[0051.17] DevNet: Browse: cs_p?Game=TAGame.GameInfo_Soccar_TA?GameTags=Freeplay
+[0051.29] Log: FSaveDataExportTask(0) wrote 455156 bytes to memory
+[0051.29] Log: SaveGameDataAsync game thread time: 2 ms
+[0051.30] Log: Flushing async loaders.
+[0051.31] Log: Flushed async loaders.
+[0051.31] Log: LoadMap: cs_p?Game=TAGame.GameInfo_Soccar_TA?GameTags=Freeplay
+[0051.32] Log: Deleting old save file ..\..\TAGame\SaveDataEpic\DBE_Production\c8914e218f6d45bbb9c9980c5385a6cc_1.save
+[0051.32] Log: SaveDataExport(0): Finished - File:[..\..\TAGame\SaveDataEpic\DBE_Production\c8914e218f6d45bbb9c9980c5385a6cc.save] Result:[1]
+[0051.32] DevOnline: PsyNet Flush Start TimeoutSeconds=0.250000
+[0051.44] DevOnline: PsyNet Flush End
+[0052.01] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GameInfo_Soccar_SF.upk
+[0052.24] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFxSounds_XP_SF.upk
+[0052.33] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFx_XPProgressMenu_SF.upk
+[0052.36] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_EndGameMenu_SF.upk
+[0052.43] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_WinnerMenu_SF.upk
+[0052.48] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_MidGameScoreboard_SF.upk
+[0052.52] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_MidGameMenu_SF.upk
+[0052.57] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_HudMatchInfo_SF.upk
+[0052.63] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_Hud_SF.upk
+[0052.69] Log: Fully load package: ..\..\TAGame\CookedPCConsole\Mutators_SF.upk
+[0052.87] Log: Game class is 'GameInfo_Soccar_TA'
+[0052.89] Log: Bringing World cs_p.TheWorld up for play (0) at 2025.12.26-20.07.43
+[0052.89] Log: Flushing async loaders.
+[0053.46] Log: Flushed async loaders.
+[0053.46] ScriptLog: Destroying WebServer
+[0053.46] MatchBroadcast: Init bBroadcastMatch=(False) MatchLog=(None)
+[0053.47] ScriptLog: MatchTypeClass=(MatchType_Offline_TA)
+[0053.54] LTM: SettingsType=(CustomMatchSettingsType_PrivateMatch)
+[0053.54] LTM: SettingsType=(CustomMatchSettingsType_PrivateMatch) InSettingsType=(CustomMatchSettingsType_LocalMatch)
+[0053.55] LTM: SettingsType=(CustomMatchSettingsType_LocalMatch) InSettingsType=(CustomMatchSettingsType_LocalMatch)
+[0053.55] Log: Bringing up level for play took: 0.681793
+[0053.55] PartyChallenge: UpdateChallengeProgressForCompetitive bChallengesComplete=(True) ChallengeState=(Challenge_Success) bChallengeSync=(True) bChallengesAreValid=(True) Complete
+[0053.55] ScriptWarning: ScriptWarning, Accessed None 'CurrentNode'
+	GFxData_MenuTree_TA Transient.GFxData_MenuTree_TA_0
+	Function TAGame.GFxData_MenuTree_TA:HandleChallengeManagerStateUpdate:0016
+Script call stack:
+	Function TAGame.GFxData_LocalPlayer_TA:HandleReceivedController
+	Function TAGame.GFxData_LocalPlayer_TA:HandleEventChallengeManagerStateChanged
+	Function TAGame.GFxData_MenuTree_TA:HandleChallengeManagerStateUpdate
+
+[0053.56] Spawn: TextChatActor_TA_0 OnOwnerChanged PlayerController_TA_0
+[0053.56] ScriptLog: Uncached PlatformId for Epic|c8914e218f6d45bbb9c9980c5385a6cc|0
+[0053.62] EOSVoice: Not requesting voice token, no MatchGUID
+[0053.63] Log: ########### Finished loading level: 2.319225 seconds
+[0053.90] DevOnline: WebRequest_X_28 SEND: https://rl-cdn.psyonix.com/Ads/Prod/249.L5ybuJQk/201.jpg
+[0054.05] DevOnline: WebRequest_X_28 RECV: 200 
+[0054.06] Log: FCacheExportTask(..\..\TAGame\Cache\WebCache/aHR0cHM6Ly9ybC1jZG4ucHN5b25peC5jb20vQWRzL1Byb2QvMjQ5Lkw1eWJ1SlFrLzIwMS5qcGc=) wrote 508223 bytes to memory
+[0054.20] DevOnline: WebRequest_X_29 SEND: https://rl-cdn.psyonix.com/Ads/Prod/249.L5ybuJQk/frosty.jpg
+[0054.30] DevOnline: WebRequest_X_29 RECV: 200 
+[0054.31] Log: FCacheExportTask(..\..\TAGame\Cache\WebCache/aHR0cHM6Ly9ybC1jZG4ucHN5b25peC5jb20vQWRzL1Byb2QvMjQ5Lkw1eWJ1SlFrL2Zyb3N0eS5qcGc=) wrote 689871 bytes to memory
+[0054.45] DevOnline: WebRequest_X_30 SEND: https://rl-cdn.psyonix.com/Ads/Prod/249.L5ybuJQk/401.jpg
+[0054.52] DevOnline: WebRequest_X_30 RECV: 200 
+[0054.52] Log: FCacheExportTask(..\..\TAGame\Cache\WebCache/aHR0cHM6Ly9ybC1jZG4ucHN5b25peC5jb20vQWRzL1Byb2QvMjQ5Lkw1eWJ1SlFrLzQwMS5qcGc=) wrote 316448 bytes to memory
+[0054.64] DevOnline: WebRequest_X_31 SEND: https://rl-cdn.psyonix.com/Ads/Prod/249.L5ybuJQk/402.jpg
+[0054.70] DevOnline: WebRequest_X_31 RECV: 200 
+[0054.70] Log: FCacheExportTask(..\..\TAGame\Cache\WebCache/aHR0cHM6Ly9ybC1jZG4ucHN5b25peC5jb20vQWRzL1Byb2QvMjQ5Lkw1eWJ1SlFrLzQwMi5qcGc=) wrote 202733 bytes to memory
+[0054.83] DevOnline: WebRequest_X_32 SEND: https://rl-cdn.psyonix.com/Ads/Prod/249.L5ybuJQk/krabby.jpg
+[0054.94] DevOnline: WebRequest_X_32 RECV: 200 
+[0054.94] Log: FCacheExportTask(..\..\TAGame\Cache\WebCache/aHR0cHM6Ly9ybC1jZG4ucHN5b25peC5jb20vQWRzL1Byb2QvMjQ5Lkw1eWJ1SlFrL2tyYWJieS5qcGc=) wrote 265686 bytes to memory
+[0059.74] DevOnline: EOSSDK-LogEOSRTC: TickTracker Tick is delayed. TimePeriod=[10.012962s]  TickIntervalThreshold=[0.100000s] MaxTickInterval=[0.170768s] MaxExecutionTime=[0.000062s] TicksCount=[438] ExpectedTicksCount=[1001]
+[0064.02] PsyNetBeaconDetail_X: PsyNetBeacon_X_0 ReserveConnection ReservationID=(3B85B8D6B494468A9ACFA09742D7499E) ConnectionID=(eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJqdGkiOiIwNzc5ODNhZjFlYzQ0NDRmODQ0ZTcwZGM4MDAyNDQwNiIsImlzcyI6IlBzeU5ldCIsInBsYXllcl9pZCI6IkVwaWN8Yzg5MTRlMjE4ZjZkNDViYmI5Yzk5ODBjNTM4NWE2Y2N8MCIsInNlcnZlcl9uYW1lIjoiVVNFMS0wQjE4ODk2MjM4MTlBQTE1MC1aZW5pdGgyIiwiaWF0IjoxNzY2ODAxMjcyLCJuYmYiOjE3NjY4MDEyNzIsImV4cCI6MTc2NjgxNTY3Mn0.VrNDkMOGSGkJdX1agIY1ttSkcGi6bX72qAOhfmakN9U4xOEYOiL03yipgFeUtmLFGHtAWeU81m3w4DRbeIVSvg)
+[0064.02] PsyNetBeaconDetail_X: PsyNetBeacon_X_0 ClientHandleMessage Message.MessageType=(ClientReservationMessage_X) Message.ReservationID=(3B85B8D6B494468A9ACFA09742D7499E)
+[0064.02] CheckReservation: Received game server from notification (v3) Message.Reservation=((ServerName="USE1-0B1889623819AA150-Zenith2",Playlist=3,Region="USE",ReservationID="3B85B8D6B494468A9ACFA09742D7499E",DSRToken="eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJqdGkiOiIwNzc5ODNhZjFlYzQ0NDRmODQ0ZTcwZGM4MDAyNDQwNiIsImlzcyI6IlBzeU5ldCIsInBsYXllcl9pZCI6IkVwaWN8Yzg5MTRlMjE4ZjZkNDViYmI5Yzk5ODBjNTM4NWE2Y2N8MCIsInNlcnZlcl9uYW1lIjoiVVNFMS0wQjE4ODk2MjM4MTlBQTE1MC1aZW5pdGgyIiwiaWF0IjoxNzY2ODAxMjcyLCJuYmYiOjE3NjY4MDEyNzIsImV4cCI6MTc2NjgxNTY3Mn0.VrNDkMOGSGkJdX1agIY1ttSkcGi6bX72qAOhfmakN9U4xOEYOiL03yipgFeUtmLFGHtAWeU81m3w4DRbeIVSvg",JoinName="LA3DZ0P1L6ZQBTYF",JoinPassword="7LM6P4SIZB7WJV1U"))
+[0064.02] JoinGame: StartJoin Reservation=((ServerName="USE1-0B1889623819AA150-Zenith2",Playlist=3,Region="USE",ReservationID="3B85B8D6B494468A9ACFA09742D7499E",DSRToken="eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJqdGkiOiIwNzc5ODNhZjFlYzQ0NDRmODQ0ZTcwZGM4MDAyNDQwNiIsImlzcyI6IlBzeU5ldCIsInBsYXllcl9pZCI6IkVwaWN8Yzg5MTRlMjE4ZjZkNDViYmI5Yzk5ODBjNTM4NWE2Y2N8MCIsInNlcnZlcl9uYW1lIjoiVVNFMS0wQjE4ODk2MjM4MTlBQTE1MC1aZW5pdGgyIiwiaWF0IjoxNzY2ODAxMjcyLCJuYmYiOjE3NjY4MDEyNzIsImV4cCI6MTc2NjgxNTY3Mn0.VrNDkMOGSGkJdX1agIY1ttSkcGi6bX72qAOhfmakN9U4xOEYOiL03yipgFeUtmLFGHtAWeU81m3w4DRbeIVSvg",JoinName="LA3DZ0P1L6ZQBTYF",JoinPassword="7LM6P4SIZB7WJV1U")) JoinSettings=((PlaylistId=3))
+[0064.02] JoinGame: GotoJoinGameState OnlineGameJoinGame_TA -> VerifyPrivileges
+[0064.02] Online: TryToPlayOnline ControllerID=(-1)
+[0064.02] Matchmaking: OnlineGameMatchmaking_X_0 Searching ->
